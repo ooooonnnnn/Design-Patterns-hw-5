@@ -21,6 +21,7 @@ public class UI
     public void CreateButtons(MethodInfo[] methods, Object receiver)
     {
         //Clear old buttons
+        buttons.ForEach(b => b.ClearCallbacks());
         
         //Create new buttons
         buttons = new();
@@ -34,11 +35,13 @@ public class UI
             buttons.Add(newButton);
         }
 
+        Console.WriteLine("Choose an action:");
         for (var i = 0; i < buttons.Count; i++)
         {
             var button = buttons[i];
             Console.WriteLine($"{i}: {button.Text}");
         }
+        Console.WriteLine();
     }
     
     public void ClickButton(uint index)

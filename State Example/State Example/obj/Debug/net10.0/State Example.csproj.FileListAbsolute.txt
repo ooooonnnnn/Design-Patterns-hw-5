@@ -1,0 +1,15 @@
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\bin\Debug\net10.0\State Example.exe
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\bin\Debug\net10.0\State Example.deps.json
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\bin\Debug\net10.0\State Example.runtimeconfig.json
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\bin\Debug\net10.0\State Example.dll
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\bin\Debug\net10.0\State Example.pdb
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.AssemblyInfoInputs.cache
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.AssemblyInfo.cs
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.csproj.CoreCompileInputs.cache
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.sourcelink.json
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.dll
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\refint\State Example.dll
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.pdb
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\State Example.genruntimeconfig.cache
+C:\Users\omrit\Documents\GitHub\Design Patterns hw 6\State Example\State Example\obj\Debug\net10.0\ref\State Example.dll

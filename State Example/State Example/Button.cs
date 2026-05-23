@@ -16,5 +16,7 @@ public class Button(string text)
 
     public void AddCallback(Action callback) => OnClick += callback;
     
-    public void ClearCallbacks(Action callback) => OnClick  = null;
+    public void ClearCallbacks() => OnClick  = null;
+    
+    ~Button() => Console.WriteLine($"Button {Text} destroyed");
 }
