@@ -4,7 +4,7 @@ public class PublishedState : PostStateBase, IDeletable
 {
     public PublishedState()
     {
-        name = "PublishedState";
+        name = "Published";
     }
 
     public void Recall() => post.ChangeState<DraftState>();
